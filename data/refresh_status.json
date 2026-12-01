@@ -1,25 +1,25 @@
 {
-  "run_utc": "2026-11-24T01:09:42.323225+00:00",
+  "run_utc": "2026-12-01T04:06:47.527819+00:00",
   "window": [
-    "2026-11-03",
-    "2026-11-24"
+    "2026-11-10",
+    "2026-12-01"
   ],
   "status": "success",
   "sources": {
     "complaints": {
-      "downloaded": 963,
-      "total": 5694,
-      "net_new": 307
+      "downloaded": 865,
+      "total": 6008,
+      "net_new": 314
     },
     "inspections": {
-      "downloaded": 6741,
-      "total": 44224,
-      "net_new": 929
+      "downloaded": 8094,
+      "total": 49568,
+      "net_new": 5344
     }
   },
   "mart": {
-    "complaints": 5694,
-    "inspections": 44224,
-    "daily_grains": 8155
+    "complaints": 6008,
+    "inspections": 49568,
+    "daily_grains": 8903
   }
 }
